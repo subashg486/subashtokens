@@ -1,0 +1,81 @@
+{
+  "color": {
+    "white": { "value": "#ffffff" },
+    "black": { "value": "#121212" },
+    "gradient": {
+      "primary": { "value": "linear-gradient(133deg, #662d91 0%, #5241b0 98.5%)" },
+      "dark": { "value": "linear-gradient(133deg, #8f5ab8 0%, #3b2f7f 100%)" },
+      "light": { "value": "linear-gradient(180deg, #8f5ab8 0%, #735cf7 100%)" }
+    },
+    "primary": {
+      "default": { "value": "#662d91" },
+      "dark": { "value": "#8f5ab8" },
+      "light": { "value": "#8f5ab8" }
+    },
+    "secondary": {
+      "b500": { "value": "#5241b0" },
+      "b400": { "value": "#3b2f7f" },
+      "b300": { "value": "#735cf7" }
+    },
+    "grey": {
+      "g50": { "value": "#f1f1f1" },
+      "g75": { "value": "#c4c4c4" },
+      "g100": { "value": "#ababab" },
+      "g200": { "value": "#878787" },
+      "g300": { "value": "#6e6e6e" },
+      "g400": { "value": "#4d4d4d" },
+      "g500": { "value": "#434343" },
+      "g600": { "value": "#232323" }
+    },
+    "status": {
+      "success": { "value": "#208738" },
+      "danger": { "value": "#dc3545" },
+      "warning": { "value": "#ffc107" }
+    }
+  },
+  "font": {
+    "families": {
+      "inter": { "value": "Inter" }
+    },
+    "weights": {
+      "bold": { "value": "700" },
+      "semibold": { "value": "600" },
+      "medium": { "value": "500" },
+      "regular": { "value": "400" }
+    },
+    "sizes": {
+      "xl": { "value": "28px" },
+      "lg": { "value": "20px" },
+      "base": { "value": "16px" },
+      "sm": { "value": "14px" },
+      "xs": { "value": "12px" }
+    },
+    "line-heights": {
+      "40": { "value": "40px" },
+      "36": { "value": "36px" }
+    },
+    "letter-spacing": {
+      "tight": { "value": "0%" }
+    },
+    "paragraph-spacing": {
+      "none": { "value": "0" }
+    },
+
+     "global": {
+    "color": {
+      "primary": {
+        "default": {
+          "light": { "value": "#007bff" },
+          "dark": { "value": "#080808" }
+        }
+      },
+      "secondary": {
+        "b500": {
+          "light": { "value": "#6c757d" },
+          "dark": { "value": "#adb5bd" }
+        }
+      }
+    }
+  }
+  }
+}

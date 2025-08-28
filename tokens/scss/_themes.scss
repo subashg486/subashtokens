@@ -1,0 +1,23 @@
+// // src/tokens/scss/_themes.scss
+// @import "_custom-common";
+
+// :root {
+//   --color-primary: #{$font-global-color-primary-default-light};
+//   --color-secondary: #{$font-global-color-secondary-b500-light};
+// }
+
+// [data-theme="dark"] {
+//   --color-primary: #{$font-global-color-primary-default-dark};
+//   --color-secondary: #{$font-global-color-secondary-b500-dark};
+// }
+@import "_custom-common";
+
+// :root {
+//   --color-primary: #{$color-white};
+//   --color-secondary: #{$font-global-color-secondary-b500-light};
+// }
+
+[data-theme="dark"] {
+  --color-primary: #{$font-global-color-primary-default-dark};
+  --color-secondary: #{$font-global-color-secondary-b500-dark};
+}

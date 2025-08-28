@@ -1,0 +1,28 @@
+
+{
+  "source": ["tokens/lib/common.token.json"],
+  "platforms": {
+    "scss": {
+      "transformGroup": "scss",
+      "buildPath": "tokens/scss/",
+      "files": [
+        {
+          "destination": "_custom-common.scss",
+          "format": "scss/variables"
+        }
+      ]
+    },
+     "css": {
+      "transformGroup": "css",
+      "buildPath": "tokens/scss/",
+      "files": [
+        {
+          "destination": "_light.css",
+          "format": "css/variables"
+        }
+      ]
+    }
+  }
+}
+
+

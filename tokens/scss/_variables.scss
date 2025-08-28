@@ -1,0 +1,13 @@
+@import "bootstrap/scss/functions";
+@import "_custom-common";
+@import "_themes";
+$primary: $color-primary-default;
+$secondary: $color-secondary-b500;
+
+
+body {
+  background-color: var(--color-primary)!important;
+  color: var(--color-secondary)!important;
+}
+
+@import "bootstrap/scss/bootstrap";
